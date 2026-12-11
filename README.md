@@ -1,7 +1,7 @@
 # Staj ve İş İlanı Panosu
 
-**Hazırlayan:** Eminkaraer  
-**Yayın adresi:** https://Eminkaraer.github.io/webtek-ilan-panosu/
+**Hazırlayan:** Mehmet Emin Karaer  
+**Yayın adresi:** https://eminkaraer.github.io/webtek-ilan-panosu/
 
 ## Proje hakkında
 
